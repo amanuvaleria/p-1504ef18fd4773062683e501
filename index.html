@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Mapas de Teclado: toque sua primeira música em 7 dias</title>
+<meta name="claude:search" content="Página de vendas do produto digital 50 Mapas Mentais de Teclado, para iniciantes tocarem a primeira música em 7 dias. Tem hero azul-marinho, carrossel de mapas, bônus, dois planos de preço, garantia e perguntas frequentes. Landing page de oferta de curso de teclado.">
+<meta name="description" content="50 mapas visuais de teclado, plano de 7 dias com o comando de cada dia para quem nunca tocou tocar a primeira música com a mão direita em até 7 dias.">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @keyframes cta-pulse {
+    0%   { transform: scale(1);    box-shadow: 0 0 0 0 rgba(5,150,105,.55); }
+    70%  { transform: scale(1.04); box-shadow: 0 0 0 18px rgba(5,150,105,0); }
+    100% { transform: scale(1);    box-shadow: 0 0 0 0 rgba(5,150,105,0); }
+  }
+  .cta-pulse { animation: cta-pulse 1.8s ease-out infinite; }
+  .cta-pulse:hover { animation-play-state: paused; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 40s linear infinite; width: max-content; }
+  .marquee-track:hover { animation-play-state: paused; }
+  details summary::-webkit-details-marker { display: none; }
+  details[open] .faq-icon { transform: rotate(45deg); }
+</style>
+</head>
+<body class="bg-white text-stone-800 antialiased">
+
+<!-- 1. BARRA DE URGÊNCIA -->
+<div class="w-full bg-cyan-400 text-[#0b1f3f] text-center font-black uppercase tracking-wide text-xs sm:text-sm py-2.5 px-4">
+  Oferta disponível somente hoje
+</div>
+
+<!-- 2. HERO -->
+<header class="w-full bg-[#0b1f3f] text-white">
+  <div class="max-w-4xl mx-auto px-5 pt-10 pb-14 text-center">
+    <span class="inline-block rounded-full bg-white/10 border border-cyan-300/40 text-cyan-200 font-bold text-xs sm:text-sm px-4 py-1.5 mb-5">🎯 Sua meta de 2027: tocar teclado. Comece em 7 dias.</span>
+    <h1 class="text-3xl sm:text-5xl font-black uppercase leading-tight">
+      50 mapas de teclado prontos para você tocar sua primeira música em 7 dias
+    </h1>
+    <p class="mt-4 text-lg sm:text-2xl font-black uppercase text-emerald-400 leading-snug">
+      Ache as notas, posicione a mão e toque a melodia do começo ao fim
+    </p>
+
+    <img src="imagens-leves/pack-completo-3-bonus.webp" alt="Pack Completo: 50 Mapas Mentais de Teclado e 3 bônus" class="mt-8 mx-auto w-full max-w-2xl h-auto">
+
+    <p class="mt-8 text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+      Você abre o mapa do dia no celular ou imprime e coloca ao lado do teclado. No desenho você vê quais teclas apertar e com qual dedo, segue o comando do dia e faz o exercício de 5 minutos. São 15 minutos por dia e, no dia 7, você toca a melodia da <strong class="text-white">sua primeira música</strong> com a mão direita, do começo ao fim, sem partitura.
+    </p>
+
+    <a href="#planos" class="cta-pulse mt-8 inline-flex items-center gap-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 px-7 py-4 font-black uppercase text-white text-base sm:text-lg">
+      Quero receber meus 50 mapas de teclado
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+
+    <div class="mt-6 flex justify-center gap-3">
+      <span class="rounded-full bg-white text-[#0b1f3f] font-bold text-sm px-4 py-1.5">⚡ Acesso Imediato</span>
+      <span class="rounded-full bg-white text-[#0b1f3f] font-bold text-sm px-4 py-1.5">📱 100% Digital</span>
+    </div>
+    <p class="mt-3 text-sm text-stone-400">receba instantaneamente no seu WhatsApp e e-mail</p>
+
+    <!-- Avatares de prova social (asset fixo da skill): quando o arquivo existir, inserir aqui
+    <img src="imagens-leves/hero-avatars-publico.webp" alt="Pessoas que já usam nossos materiais" class="mx-auto h-10 sm:h-12 w-auto mt-4 mb-2"> -->
+    <div class="mt-5"></div>
+
+    <p class="text-sm sm:text-base font-black uppercase text-emerald-400 leading-snug max-w-2xl mx-auto">
+      Iniciantes, quem tem teclado parado em casa e quem serve na igreja que querem aprender e tocar de verdade
+    </p>
+  </div>
+</header>
+
+<!-- 3. CARROSSEL DE EXEMPLOS -->
+<section class="py-14 bg-[#FDFBF7] overflow-hidden">
+  <h2 class="max-w-3xl mx-auto px-5 text-center text-2xl sm:text-3xl font-black uppercase text-[#0b1f3f]">
+    Veja como tocar com mapas visuais, uma ideia por página
+  </h2>
+  <p class="text-center text-stone-500 mt-2 px-5">Cada mapa é 1 página: o desenho das teclas, o nome das notas e o que fazer com a mão.</p>
+  <div class="mt-10">
+    <div class="marquee-track flex gap-6" id="carrossel"></div>
+  </div>
+</section>
+
+<!-- 4. MECANISMO -->
+<section class="py-16 px-5">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-center text-3xl sm:text-4xl font-black text-[#0b1f3f]">O que você encontra nos 50 Mapas de Teclado</h2>
+    <p class="text-center text-stone-500 mt-3 max-w-2xl mx-auto">O método <strong class="text-stone-800">Mapa → Mão</strong>: o mapa mostra onde fica, o comando diz o que fazer, e você repete no teclado.</p>
+    <div class="mt-10 grid md:grid-cols-2 gap-10 items-center">
+      <div><img src="imagens-leves/professora-banner.webp" alt="Professora segurando um mapa mental do teclado ao lado do teclado" class="w-full h-auto rounded-3xl shadow-lg"></div>
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="shrink-0 w-11 h-11 rounded-xl bg-amber-100 flex items-center justify-center text-xl">🗺️</div>
+          <div><h3 class="font-bold text-lg">1. Você olha o mapa</h3><p class="text-stone-600">Um desenho do teclado com as teclas coloridas, o nome de cada nota e o número do dedo. Nada de partitura, nada de bolinha na pauta.</p></div>
+        </div>
+        <div class="flex gap-4">
+          <div class="shrink-0 w-11 h-11 rounded-xl bg-emerald-100 flex items-center justify-center text-xl">📋</div>
+          <div><h3 class="font-bold text-lg">2. Você segue o comando do dia</h3><p class="text-stone-600">Cada dia do plano diz exatamente quais mapas abrir, o que tocar e quantas vezes repetir. Você nunca fica sem saber o próximo passo.</p></div>
+        </div>
+        <div class="flex gap-4">
+          <div class="shrink-0 w-11 h-11 rounded-xl bg-teal-100 flex items-center justify-center text-xl">🎹</div>
+          <div><h3 class="font-bold text-lg">3. Você faz o exercício de 5 minutos</h3><p class="text-stone-600">Um exercício por mapa. No dia 1 você acha o Dó. No dia 3 você lê uma música em letras. No dia 7 você toca Hallelujah completa, do começo até o fim, mesmo sem saber nada de teoria.</p></div>
+        </div>
+        <div class="rounded-2xl bg-[#FDFBF7] border border-stone-200 p-5">
+          <p class="font-bold text-[#0b1f3f]">O plano de 7 dias</p>
+          <ul class="mt-2 text-sm text-stone-600 space-y-1">
+            <li><b>Dia 1:</b> achar todas as notas e posicionar a mão</li>
+            <li><b>Dia 2:</b> tocar as primeiras 5 notas em sequência</li>
+            <li><b>Dia 3:</b> ler uma música em cifra melódica (melodia em letras)</li>
+            <li><b>Dia 4:</b> a estrofe de Hallelujah, frase por frase</li>
+            <li><b>Dia 5:</b> o refrão de Hallelujah</li>
+            <li><b>Dia 6:</b> juntar estrofe e refrão (as outras estrofes usam a mesma melodia)</li>
+            <li><b>Dia 7:</b> tocar Hallelujah inteira e gravar seu vídeo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PARA QUEM É -->
+<section class="py-16 px-5 bg-[#FDFBF7]">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-center text-3xl sm:text-4xl font-black text-[#0b1f3f]">Este material foi feito para quem nunca tocou e quer:</h2>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-2xl">🎵</div><h3 class="mt-4 font-bold text-lg">1. Tocar uma música inteira</h3><p class="mt-1 text-stone-600 text-sm">Do começo ao fim, sem parar no meio, e ouvir que saiu certo.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center text-2xl">🧭</div><h3 class="mt-4 font-bold text-lg">2. Saber exatamente por onde começar</h3><p class="mt-1 text-stone-600 text-sm">Um caminho fechado, dia a dia, no lugar de centenas de vídeos soltos no YouTube.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-2xl">📄</div><h3 class="mt-4 font-bold text-lg">3. Aprender sem partitura</h3><p class="mt-1 text-stone-600 text-sm">Notas em letras e desenhos de teclas. Se você sabe ler, você consegue seguir.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-rose-100 flex items-center justify-center text-2xl">⏱️</div><h3 class="mt-4 font-bold text-lg">4. Estudar só 15 minutos por dia</h3><p class="mt-1 text-stone-600 text-sm">Um mapa, um comando claro e um exercício de 5 minutos. Cabe antes do trabalho ou depois do jantar.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-2xl">💪</div><h3 class="mt-4 font-bold text-lg">5. Provar que não precisa de "dom"</h3><p class="mt-1 text-stone-600 text-sm">Com 30, 40 ou 60 anos. O que faltava era a sequência certa, não talento.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 p-6"><div class="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center text-2xl">⛪</div><h3 class="mt-4 font-bold text-lg">6. Chegar aos louvores da igreja</h3><p class="mt-1 text-stone-600 text-sm">Depois da primeira semana, os mapas de acordes e de duas mãos levam você até os louvores.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TUDO O QUE VOCÊ VAI RECEBER -->
+<section class="py-16 px-5">
+  <div class="max-w-4xl mx-auto text-center">
+    <span class="inline-flex items-center gap-2 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs uppercase px-4 py-1.5">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+      Acesso imediato
+    </span>
+    <h2 class="mt-4 text-3xl sm:text-4xl font-black text-[#0b1f3f]">Tudo o que você vai receber.</h2>
+    <img src="imagens-leves/pack-completo-3-bonus.webp" alt="Pack Completo: 50 Mapas Mentais de Teclado e 3 bônus" class="mt-8 mx-auto w-full max-w-xl h-auto">
+
+    <div class="mt-8 rounded-3xl bg-[#FDFBF7] border border-stone-200 p-6 sm:p-10 text-left">
+      <h3 class="text-xl font-black text-[#0b1f3f]">Os 5 módulos de mapas</h3>
+      <ul class="mt-5 space-y-4">
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><p><b>Módulo 1 · Conhecendo o teclado (mapas 1 a 8):</b> o padrão das teclas pretas, como achar o Dó em qualquer teclado, os nomes das 7 notas, a numeração dos dedos e a postura.</p></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><p><b>Módulo 2 · Mão direita e melodia (mapas 9 a 20):</b> cifra melódica, posição de 5 dedos, escala de Dó, passagem do polegar e os 5 erros mais comuns da mão direita.</p></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><p><b>Módulo 3 · Acordes (mapas 21 a 34):</b> a fórmula do acorde maior e menor, os 6 acordes que mais aparecem, inversões e como ler cifra.</p></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><p><b>Módulo 4 · Juntando as mãos (mapas 35 a 42):</b> acorde na esquerda e melodia na direita, ritmo automático, as 4 sequências que tocam centenas de músicas e o plano dos próximos 30 dias.</p></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><p><b>Módulo 5 · Sua primeira música (mapas 43 a 50):</b> Hallelujah do zero: ouvir a música, as posições da mão, o ritmo com palmas, estrofe, refrão, juntar as partes, a música completa e, depois, os acordes para a mão esquerda. E logo na primeira página você já vê o refrão que vai tocar no dia 7.</p></li>
+      </ul>
+      <h3 class="mt-8 text-xl font-black text-[#0b1f3f]">E ainda, no produto principal</h3>
+      <ul class="mt-4 grid sm:grid-cols-2 gap-3">
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Plano de 7 dias</b> com checklist diário</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Comando do dia</b>: o que estudar em cada dia, do 1 ao 7</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Vídeo da melodia</b> de Hallelujah tocada no teclado, para ouvir e ver as notas</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>PDF em A4</b> para imprimir ou ler no celular</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Serve em teclado de 61 teclas</b> ou maior</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Acesso vitalício</b>, sem mensalidade</span></li>
+        <li class="flex gap-3"><span class="text-emerald-600 font-black">✓</span><span><b>Garantia de 30 dias</b></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. BÔNUS -->
+<section class="py-16 px-5 bg-[#FDFBF7]">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-center text-3xl sm:text-4xl font-black text-[#0b1f3f]">E no Pack Completo você leva 3 bônus</h2>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl border border-stone-200 p-5 flex flex-col">
+        <div class="flex gap-2"><span class="rounded-full bg-[#0b1f3f] text-white text-xs font-black px-3 py-1">BÔNUS 1</span><span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1">INCLUÍDO</span></div>
+        <img src="imagens-leves/bonus-5.webp" alt="Capa do bônus 1: +5 Cifras Melódicas" class="mt-4 w-full h-auto rounded-2xl" loading="lazy">
+        <h3 class="mt-4 font-black text-lg">+5 Cifras Melódicas</h3>
+        <p class="mt-1 text-sm text-stone-600 flex-1">Louvores para tocar depois de Hallelujah, nas mesmas cores dos mapas e com acordes opcionais: Mais Perto Quero Estar, A Ele a Glória, Eu Navegarei e outros.</p>
+        <div class="mt-4 flex justify-between items-baseline text-sm"><span class="text-stone-400 line-through">De: R$ 19,90</span><span class="text-emerald-600 font-black">Por: Grátis hoje</span></div>
+      </div>
+      <div class="bg-white rounded-3xl border border-stone-200 p-5 flex flex-col">
+        <div class="flex gap-2"><span class="rounded-full bg-[#0b1f3f] text-white text-xs font-black px-3 py-1">BÔNUS 2</span><span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1">INCLUÍDO</span></div>
+        <img src="imagens-leves/bonus-2.webp" alt="Capa do bônus 2: Arpejos Fáceis" class="mt-4 w-full h-auto rounded-2xl" loading="lazy">
+        <h3 class="mt-4 font-black text-lg">Arpejos Fáceis</h3>
+        <p class="mt-1 text-sm text-stone-600 flex-1">Arpejos de Dó, Lá menor, Fá e Sol, nota por nota, num treino de 5 minutos por dia que solta os dedos e prepara a mão para os acordes.</p>
+        <div class="mt-4 flex justify-between items-baseline text-sm"><span class="text-stone-400 line-through">De: R$ 27,00</span><span class="text-emerald-600 font-black">Por: Grátis hoje</span></div>
+      </div>
+      <div class="bg-white rounded-3xl border border-stone-200 p-5 flex flex-col">
+        <div class="flex gap-2"><span class="rounded-full bg-[#0b1f3f] text-white text-xs font-black px-3 py-1">BÔNUS 3</span><span class="rounded-full bg-emerald-100 text-emerald-800 text-xs font-black px-3 py-1">INCLUÍDO</span></div>
+        <img src="imagens-leves/bonus-destrave.webp" alt="Capa do bônus 3: Destrave a Mão Esquerda" class="mt-4 w-full h-auto rounded-2xl" loading="lazy">
+        <h3 class="mt-4 font-black text-lg">Destrave a Mão Esquerda</h3>
+        <p class="mt-1 text-sm text-stone-600 flex-1">Exercícios simples para a mão esquerda, com a numeração dos dedos, para ela parar de travar quando você junta as duas mãos.</p>
+        <div class="mt-4 flex justify-between items-baseline text-sm"><span class="text-stone-400 line-through">De: R$ 27,00</span><span class="text-emerald-600 font-black">Por: Grátis hoje</span></div>
+      </div>
+    </div>
+
+    <div class="mt-10 mx-auto max-w-xl bg-white rounded-3xl border-2 border-emerald-500 shadow-lg p-7 text-center">
+      <p class="text-xs font-black uppercase tracking-widest text-stone-500">Valor somado dos 3 bônus</p>
+      <div class="mt-2 flex justify-center items-baseline gap-4">
+        <span class="text-xl text-stone-400 line-through">R$ 73,90</span>
+        <span class="text-3xl font-black text-emerald-600">Grátis hoje</span>
+      </div>
+      <p class="mt-3 text-sm text-stone-600">Os 3 bônus vêm completos, sem custo adicional, no Pack Completo.</p>
+      <div class="mt-4 flex justify-center gap-2 text-xs font-bold">
+        <span class="rounded-full bg-stone-100 px-3 py-1">⚡ Acesso imediato</span>
+        <span class="rounded-full bg-stone-100 px-3 py-1">🔒 Compra segura</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PLANOS -->
+<section id="planos" class="py-16 px-5">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center">
+      <span class="inline-block rounded-full bg-rose-100 text-rose-700 font-black text-xs uppercase px-4 py-1.5">Preço de lançamento a partir de R$ 27</span>
+      <h2 class="mt-4 text-3xl sm:text-4xl font-black text-[#0b1f3f]">Escolha seu plano.</h2>
+      <p class="mt-2 text-stone-600">Os dois planos têm os 50 mapas, e o plano de 7 dias com o comando de cada dia. O Completo soma os 3 bônus.</p>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-6 items-stretch">
+      <!-- BÁSICO -->
+      <div class="rounded-3xl border border-stone-200 p-6 sm:p-8 flex flex-col">
+        <div class="flex justify-between items-center text-xs font-black">
+          <span class="rounded-full bg-rose-100 text-rose-700 px-3 py-1">LANÇAMENTO</span>
+          <span class="text-stone-500">50 mapas + plano de 7 dias</span>
+        </div>
+        <img src="imagens-leves/pack-basico.webp" alt="Pack Básico: 50 Mapas Mentais de Teclado e Plano de 7 dias" class="mt-5 mx-auto w-full max-w-xs h-auto" loading="lazy">
+        <h3 class="mt-5 text-2xl font-black">Pack Básico</h3>
+        <p class="text-stone-600 text-sm">Tudo o que você precisa para tocar a primeira música em 7 dias.</p>
+        <p class="mt-4 text-xs text-stone-500 uppercase font-bold">Pagamento único</p>
+        <p class="text-5xl font-black text-[#0b1f3f]">R$ 27</p>
+        <p class="text-xs text-stone-500">Sem mensalidade • Acesso vitalício</p>
+        <ul class="mt-5 space-y-2 text-sm flex-1">
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>50 mapas em PDF imprimível</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Plano de 7 dias com checklist</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Comando do que estudar em cada dia</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Acesso vitalício a todo o material</li>
+        </ul>
+        <a href="#CHECKOUT-BASICO" class="mt-6 block text-center rounded-2xl border-2 border-[#0b1f3f] text-[#0b1f3f] font-black uppercase py-4 hover:bg-[#0b1f3f] hover:text-white">Quero o Pack Básico</a>
+      </div>
+
+      <!-- COMPLETO -->
+      <div class="relative rounded-3xl border-2 border-emerald-500 shadow-xl p-6 sm:p-8 flex flex-col">
+        <span class="absolute -top-3 right-6 rounded-full bg-emerald-600 text-white text-xs font-black px-3 py-1">⚡ MAIS COMPLETO</span>
+        <div class="flex justify-between items-center text-xs font-black">
+          <span class="rounded-full bg-rose-100 text-rose-700 px-3 py-1">LANÇAMENTO</span>
+          <span class="text-stone-500">50 mapas + 3 bônus</span>
+        </div>
+        <img src="imagens-leves/pack-completo-3-bonus.webp" alt="Pack Completo: 50 Mapas Mentais de Teclado e 3 bônus" class="mt-5 mx-auto w-full max-w-xs h-auto" loading="lazy">
+        <h3 class="mt-5 text-2xl font-black">Pack Completo</h3>
+        <p class="text-stone-600 text-sm">A primeira música em 7 dias e o caminho pronto para as próximas.</p>
+        <p class="mt-4 text-xs text-stone-500 uppercase font-bold">Pagamento único</p>
+        <p class="text-5xl font-black text-emerald-600">R$ 47</p>
+        <p class="text-xs text-stone-500">Só R$ 20 a mais pelos 3 bônus</p>
+        <ul class="mt-5 space-y-2 text-sm flex-1">
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span><b>Tudo o que está no Pack Básico</b></li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Bônus 1: +5 Cifras Melódicas</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Bônus 2: Arpejos Fáceis</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Bônus 3: Destrave a Mão Esquerda</li>
+          <li class="flex gap-2"><span class="text-emerald-600 font-black">✓</span>Acesso vitalício a todo o material</li>
+        </ul>
+        <a href="#CHECKOUT-COMPLETO" class="cta-pulse mt-6 flex justify-center items-center gap-2 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-black uppercase py-4">
+          Quero o Pack Completo
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 text-center max-w-2xl mx-auto">
+      <p class="font-black text-lg text-[#0b1f3f]">Uma única aula particular de teclado já custa mais que o Pack Completo.</p>
+      <p class="mt-4 font-black text-lg text-[#0b1f3f]">Este ano, o teclado não fica parado: comece em janeiro e toque sua primeira música ainda na primeira semana do ano.</p>
+      <p class="mt-1 text-stone-600">E os mapas ficam com você: imprime uma vez, deixa ao lado do teclado e consulta por anos, até para ensinar alguém da família.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. GARANTIA -->
+<section class="px-5 pb-16">
+  <div class="max-w-4xl mx-auto rounded-3xl bg-[#FDFBF7] border border-stone-200 p-8 sm:p-10 flex flex-col sm:flex-row items-center gap-8">
+    <img src="imagens-leves/selo-garantia-30-dias.webp" alt="Selo de garantia de 30 dias" class="shrink-0 w-[160px] h-[160px]" loading="lazy">
+    <div class="text-center sm:text-left">
+      <h2 class="text-2xl sm:text-3xl font-black text-[#0b1f3f]">30 dias de garantia para testar no seu teclado.</h2>
+      <p class="mt-3 text-stone-600">Siga o plano: 1 mapa, 1 comando e 15 minutos por dia. Se dentro de 30 dias você achar que não é para você, é só pedir o reembolso, sem burocracia. Você tem o prazo do plano inteiro e ainda sobram 23 dias para decidir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. COMO FUNCIONA O ACESSO -->
+<section class="py-16 px-5 bg-[#FDFBF7]">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl sm:text-4xl font-black text-[#0b1f3f]">Como funciona o acesso</h2>
+    <p class="text-sm font-bold text-stone-500 mt-1">(passo a passo)</p>
+    <p class="mt-2 text-stone-500">Em poucos minutos o mapa do dia 1 já está ao lado do seu teclado.</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 text-left">
+      <div class="bg-white rounded-2xl border border-stone-200 shadow-sm p-6"><div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-2xl">💳</div><p class="mt-4 text-xs font-black text-teal-700">PASSO 1</p><h3 class="font-bold">Finalize sua compra</h3><p class="mt-1 text-sm text-stone-600">Pagamento seguro por Pix ou cartão. O acesso é liberado assim que o pagamento é aprovado.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 shadow-sm p-6"><div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-2xl">📲</div><p class="mt-4 text-xs font-black text-teal-700">PASSO 2</p><h3 class="font-bold">Receba o acesso</h3><p class="mt-1 text-sm text-stone-600">O link chega no seu WhatsApp e no seu e-mail, com os mapas e os bônus.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 shadow-sm p-6"><div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-2xl">🖨️</div><p class="mt-4 text-xs font-black text-teal-700">PASSO 3</p><h3 class="font-bold">Baixe os mapas</h3><p class="mt-1 text-sm text-stone-600">Abra o PDF no celular ou imprima em A4. Comece pelo mapa do dia 1.</p></div>
+      <div class="bg-white rounded-2xl border border-stone-200 shadow-sm p-6"><div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-2xl">🎹</div><p class="mt-4 text-xs font-black text-teal-700">PASSO 4</p><h3 class="font-bold">Toque no teclado</h3><p class="mt-1 text-sm text-stone-600">Coloque o mapa ao lado do teclado, siga o comando do dia e faça o exercício de 5 minutos.</p></div>
+    </div>
+    <a href="#planos" class="cta-pulse mt-10 inline-flex items-center gap-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 px-7 py-4 font-black uppercase text-white">
+      Quero acessar agora
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- 11. DEPOIMENTOS
+     Omitido de propósito: ainda não há prints reais de alunos.
+     Quando houver (ideal: vídeo do dia 1 e do dia 7 de alunos iniciantes), inserir aqui:
+     <section class="py-16 px-5"><h2>O que diz quem já tocou a primeira música com os 50 Mapas</h2> ...grid de prints... </section>
+-->
+
+<!-- 12. FAQ -->
+<section class="py-16 px-5">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-center text-3xl sm:text-4xl font-black text-[#0b1f3f]">Perguntas frequentes</h2>
+    <div class="mt-10 space-y-3" id="faq">
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>1. Nunca toquei nada na vida. Vou conseguir?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Sim. O mapa 1 começa nas partes do teclado e o mapa 3 ensina a achar o Dó. Ninguém pressupõe que você já saiba alguma coisa. Se você consegue ler um texto, consegue seguir os mapas.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>2. Meu teclado é simples, de 61 teclas. Serve?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Serve. Todos os mapas foram pensados para teclados de 61 teclas ou maiores, e também funcionam em piano digital. Os botões de timbre e ritmo são explicados no mapa 7 de forma que vale para qualquer marca.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>3. Mapa mental não é só teoria?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Não. Cada mapa termina num exercício de 5 minutos no teclado, e cada dia do plano tem um comando claro do que estudar. O mapa mostra onde fica, o comando diz o que fazer e você toca.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>4. Já tentei pelo YouTube e me perdi. Por que agora vai ser diferente?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Porque no YouTube você escolhe sozinho entre centenas de vídeos soltos. Aqui o caminho já está fechado: o plano diz qual mapa abrir em cada dia, em ordem, até a música do dia 7.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>5. Vou tocar louvor na igreja em 7 dias?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Em 7 dias você toca a melodia de Hallelujah com a mão direita, do começo ao fim. Acordes e as duas mãos juntas vêm nas semanas seguintes, nos mapas 21 a 42. O Mapa 42 traz o plano dos 30 dias seguintes para chegar até o louvor. Preferimos prometer o que você realmente vai conseguir.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>6. Não tenho tempo. Quanto preciso estudar?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">15 minutos por dia. Cada dia do plano é 1 a 3 mapas curtos e o exercício de 5 minutos.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>7. É curso ou PDF? Vou pagar todo mês?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">É um PDF com os 50 mapas e o plano de 7 dias, mais o vídeo da melodia de Hallelujah na área de membros. O pagamento é único, sem mensalidade, e o acesso é vitalício.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>8. Qual a diferença entre o Pack Básico e o Pack Completo?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Os dois têm os 50 mapas, e o plano de 7 dias, ou seja, tudo para tocar a primeira música. O Completo acrescenta 3 bônus: +5 Cifras Melódicas, Arpejos Fáceis e Destrave a Mão Esquerda, por R$ 20 a mais.</p></details>
+      <details class="bg-white rounded-2xl border border-stone-200 p-5"><summary class="flex justify-between gap-4 cursor-pointer font-bold"><span>9. E se em 7 dias eu não conseguir?</span><span class="faq-icon transition text-emerald-600 text-xl leading-none">+</span></summary><p class="mt-3 text-stone-600">Você tem 30 dias de garantia. Se achar que não é para você, pede o reembolso e recebe o valor de volta, sem burocracia.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 13. RODAPÉ -->
+<footer class="bg-[#0b1f3f] text-stone-400 text-center text-xs px-5 py-8 space-y-2">
+  <p>© 2026 50 Mapas de Teclado Fácil e Descomplicado. Todos os direitos reservados.</p>
+  <p>Este site não é afiliado ao Facebook nem a qualquer entidade do Facebook. Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site.</p>
+  <p>Os resultados dependem da prática diária de cada pessoa.</p>
+</footer>
+
+<script>
+/* Carrossel: amostras reais dos mapas (duplicadas para o loop contínuo) */
+const mapas = [1,2,3,4,5,6,7,8].map(n => `<img src="imagens-leves/mapa-real-${n}.webp" alt="Página real do material, amostra ${n}" class="w-[260px] sm:w-[320px] h-auto shrink-0 rounded-2xl shadow-md" loading="lazy">`).join('');
+document.getElementById('carrossel').innerHTML = mapas + mapas;
+</script>
+</body>
+</html>
